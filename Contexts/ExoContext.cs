@@ -7,10 +7,12 @@ namespace Exo.WebApi.Contexts
 {
     public class ExoContext : DbContext
     {
-        public ExoContext() { 
+        public ExoContext()
+        {
         }
-        
-        public ExoContext(DbContextOptions<ExoContext> options) : base(options) { 
+
+        public ExoContext(DbContextOptions<ExoContext> options) : base(options)
+        {
         }
 
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
@@ -23,5 +25,6 @@ namespace Exo.WebApi.Contexts
             }
         }
         public DbSet<Projeto> Projetos { get; set; }
+        public DbSet<Usuario> Usuarios { get; set; }
     }
 }
